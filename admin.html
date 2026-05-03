@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Admin Panel</h2>
+        <a href="admin.html">Dashboard</a>
+        <a href="student.html">Student View</a>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+
+        <!-- Summary Cards -->
+        <div class="cards">
+            <div class="card glass">
+                <h3>Total Students</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div class="card glass">
+                <h3>Active Students</h3>
+                <p id="active">0</p>
+            </div>
+        </div>
+
+        <!-- Add Student Form -->
+        <div class="glass">
+            <h2>Add Student</h2>
+            <input type="text" id="name" placeholder="Name">
+            <input type="text" id="id" placeholder="ID">
+            <input type="text" id="course" placeholder="Course">
+            <button class="add-btn" onclick="addStudent()">Add</button>
+        </div>
+
+        <!-- Student Table -->
+        <div class="glass">
+            <h2>Student List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>ID</th>
+                        <th>Course</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTable"></tbody>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>Student Panel</h2>
+        <a href="student.html">Dashboard</a>
+        <a href="admin.html">Admin View</a>
+    </div>
+
+    <div class="main">
+
+        <!-- Profile -->
+        <div class="glass">
+            <h2>Student Profile</h2>
+            <img src="https://i.imgur.com/8Km9tLL.jpg" width="100" style="border-radius:50%">
+            <h3>Mamoona Tahir</h3>
+            <p>BS Computer Science</p>
+        </div>
+
+        <!-- Courses -->
+        <div class="glass">
+            <h2>Courses</h2>
+            <ul>
+                <li>Web Development</li>
+                <li>Database Systems</li>
+                <li>OOP in C++</li>
+            </ul>
+        </div>
+
+        <!-- Attendance -->
+        <div class="glass">
+            <h2>Attendance</h2>
+            <button onclick="markAttendance()">Mark Attendance</button>
+            <p id="attendMsg"></p>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

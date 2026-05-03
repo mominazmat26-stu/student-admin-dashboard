@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>Admin</h2>
+        <ul>
+            <li onclick="showSection('admin')">Dashboard</li>
+            <li onclick="showSection('student')">Student</li>
+        </ul>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <!-- ADMIN DASHBOARD -->
+        <div id="adminSection">
+
+            <!-- CARDS -->
+            <div class="cards">
+                <div class="card">Total Students: <span id="total">0</span></div>
+                <div class="card">Active Students: <span id="active">0</span></div>
+            </div>
+
+            <!-- ADD STUDENT -->
+            <h2>Add Student</h2>
+            <input type="text" id="name" placeholder="Name">
+            <input type="text" id="course" placeholder="Course">
+            <button onclick="addStudent()">Add</button>
+
+            <!-- TABLE -->
+            <h2>Student List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTable"></tbody>
+            </table>
+        </div>
+
+        <!-- STUDENT DASHBOARD -->
+        <div id="studentSection" style="display:none">
+
+            <div class="profile">
+                <img src="images/mamona.jpg" alt="Profile">
+                <h2>Mamona</h2>
+                <p>Course: Web Development</p>
+            </div>
+
+            <h3>Courses</h3>
+            <ul>
+                <li>Web Development</li>
+                <li>Mobile App Development</li>
+            </ul>
+
+            <button onclick="markAttendance()">Mark Attendance</button>
+            <p id="attendanceMsg"></p>
+
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
